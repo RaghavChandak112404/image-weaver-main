@@ -17,7 +17,7 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
             <div className="p-2 rounded-lg gradient-bg">
               <Brain className="h-5 w-5 text-primary-foreground" />
             </div>
-            <span className="font-bold text-lg">CaptionAI</span>
+            <span className="font-bold text-lg">Image Captioning</span>
           </div>
           <nav className="hidden md:flex items-center gap-1">
             {navItems.map((item) => (

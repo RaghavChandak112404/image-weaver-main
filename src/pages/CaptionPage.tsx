@@ -30,7 +30,8 @@ const CaptionPage = () => {
       const formData = new FormData();
       formData.append('image', selectedFile);
 
-      const response = await fetch('http://localhost:5000/predict_caption', {
+      const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+      const response = await fetch(`${apiUrl}/predict_caption`, {
         method: 'POST',
         body: formData,
       });

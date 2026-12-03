@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Image Captioning Project
 
 TODO: Document your project here
